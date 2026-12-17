@@ -1,0 +1,14 @@
+# deps / build
+node_modules/
+dist/
+
+# secrets — never commit
+.env
+.env.*
+!.env.example
+
+# local runtime / scratch
+*.log
+.DS_Store
+coverage/
+.tmp/

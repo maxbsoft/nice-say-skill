@@ -1,0 +1,29 @@
+{
+  "name": "nice-say",
+  "version": "0.1.0",
+  "description": "Queue-based, human-sounding `say` replacement for AI agents (Inworld TTS), shipped as an agent skill.",
+  "private": true,
+  "type": "module",
+  "bin": {
+    "nsay": "bin/nsay"
+  },
+  "scripts": {
+    "nsay": "bun src/cli.ts",
+    "test": "bun test",
+    "typecheck": "tsc --noEmit",
+    "lint": "biome check .",
+    "format": "biome check --write .",
+    "check": "bun scripts/check-english.ts && biome check . && tsc --noEmit && bun test",
+    "setup": "git config core.hooksPath .githooks && bun install",
+    "install:local": "sh scripts/install.sh",
+    "check:english": "bun scripts/check-english.ts"
+  },
+  "engines": {
+    "bun": ">=1.1"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.6.11",
+    "@types/bun": "^1.4.5",
+    "typescript": "^7.0.2"
+  }
+}
